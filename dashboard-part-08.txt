@@ -1,0 +1,4 @@
+function render(){document.getElementById('topTitle').textContent='Scheme Administrator · '+({cashless:'Cashless Claims',reimburse:'Reimbursement Claims',performance:'Performance Review',court:'Court Cases / Litigations',icr:'ICR / Financial'}[dashboard]);document.querySelectorAll('.nav').forEach((n,i)=>n.classList.toggle('active',i===['cashless','reimburse','performance','court','icr'].indexOf(dashboard)));let html=dashboard==='cashless'?cashless():dashboard==='reimburse'?reimburse():dashboard==='performance'?performance():dashboard==='court'?court():icr();document.getElementById('view').innerHTML=html+'<div class="foot">Illustrative prototype only. Dashboard figures are placeholders and are not connected to live NHIS data.</div>'}
+function setDash(d){dashboard=d;render()}
+render();
+</script></body></html>
